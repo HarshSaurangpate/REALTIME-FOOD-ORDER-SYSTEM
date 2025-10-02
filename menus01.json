@@ -1,0 +1,57 @@
+[{
+  "_id": {
+    "$oid": "5eee651f739f8c674fd736ee"
+  },
+  "name": "Popcorn",
+  "image": "Popcorn.jpg",
+  "price": "149"
+},{
+  "_id": {
+    "$oid": "5eee6671a27a66807cf2bea3"
+  },
+  "name": "Burger",
+  "image": "Burger.jpg",
+  "price": "129"
+},{
+  "_id": {
+    "$oid": "5eee6692a27a66807cf2bea4"
+  },
+  "name": "Pizza",
+  "image": "Pizza.jpg",
+  "price": "249"
+},{
+  "_id": {
+    "$oid": "5eee66a5a27a66807cf2bea5"
+  },
+  "name": "French Fries",
+  "image": "Fries.jpg",
+  "price": "189"
+},{
+  "_id": {
+    "$oid": "5eee66c4a27a66807cf2bea6"
+  },
+  "name": "Momos",
+  "image": "Momos.jpg",
+  "price": "79"
+},{
+  "_id": {
+    "$oid": "5eee66cfa27a66807cf2bea7"
+  },
+  "name": "Coca Cola",
+  "image": "Coca-cola-can.jpg",
+  "price": "49"
+},{
+  "_id": {
+    "$oid": "5eee66eea27a66807cf2bea8"
+  },
+  "name": "Pepsi",
+  "image": "pepsi-can01.jpg",
+  "price": "49"
+},{
+  "_id": {
+    "$oid": "5eee6717a27a66807cf2bea9"
+  },
+  "name": "Water Bottle",
+  "image": "water-bottle.jpg",
+  "price": "29"
+}]
